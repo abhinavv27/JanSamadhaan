@@ -7,11 +7,18 @@ import Sidebar, { defaultSidebarConfig } from "@/components/Sidebar";
 export default function AppLayout({ children }: { children: React.ReactNode }) {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
   const [isCollapsed, setIsCollapsed] = useState(false);
+  const sidebarConfig = {
+    ...defaultSidebarConfig,
+    branding: {
+      ...defaultSidebarConfig.branding,
+      title: "Citizen",
+    },
+  };
 
   return (
     <div className="flex min-h-screen bg-gray-50 dark:bg-gray-900">
       <Sidebar 
-        {...defaultSidebarConfig} 
+        {...sidebarConfig} 
         isOpen={isSidebarOpen} 
         onClose={() => setIsSidebarOpen(false)} 
         isCollapsed={isCollapsed}
