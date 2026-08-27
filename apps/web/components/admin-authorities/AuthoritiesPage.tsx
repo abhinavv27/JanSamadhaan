@@ -80,30 +80,45 @@ export default function AuthoritiesPage() {
     setLoading(true)
     setError(null)
 
-    const [profilesResult, complaintsResult, workersResult, categoriesResult] = await Promise.all([
-      supabase
-        .from("profiles")
-        .select("id, full_name, email, phone, city, department, is_blocked, created_at")
-        .eq("role", "authority")
-        .order("created_at", { ascending: false }),
-      supabase.from("complaints").select("id, assigned_officer_id, assigned_department, status, created_at, resolved_at"),
-      supabase.from("worker_profiles").select("worker_id, department"),
-      supabase.from("categories").select("name, department").eq("is_active", true),
-    ])
+    const {
+      data: { session },
+      error: sessionError,
+    } = await supabase.auth.getSession()
 
-    const firstError = profilesResult.error || complaintsResult.error || workersResult.error || categoriesResult.error
-
-    if (firstError) {
-      setError(firstError.message || "Unable to load authorities")
+    if (sessionError || !session?.access_token) {
+      setError("You must be logged in as admin")
       setAuthorities([])
       setLoading(false)
       return
     }
 
-    const profileRows = (profilesResult.data ?? []) as AuthorityProfileRow[]
-    const complaintRows = (complaintsResult.data ?? []) as ComplaintAssignmentRow[]
-    const workerRows = (workersResult.data ?? []) as WorkerProfileRow[]
-    const categoryRows = (categoriesResult.data ?? []) as CategoryRow[]
+    const response = await fetch("/api/admin/authorities", {
+      method: "GET",
+      headers: {
+        Authorization: `Bearer ${session.access_token}`,
+      },
+      cache: "no-store",
+    })
+
+    const payload = (await response.json().catch(() => null)) as {
+      error?: string
+      profiles?: AuthorityProfileRow[]
+      complaints?: ComplaintAssignmentRow[]
+      workers?: WorkerProfileRow[]
+      categories?: CategoryRow[]
+    } | null
+
+    if (!response.ok || !payload) {
+      setError(payload?.error || "Unable to load authorities")
+      setAuthorities([])
+      setLoading(false)
+      return
+    }
+
+    const profileRows = payload.profiles ?? []
+    const complaintRows = payload.complaints ?? []
+    const workerRows = payload.workers ?? []
+    const categoryRows = payload.categories ?? []
 
     const departmentsSet = new Set<string>(baseDepartments)
     const workersByDepartment = new Map<string, number>()
@@ -238,21 +253,30 @@ export default function AuthoritiesPage() {
     setSaving(true)
     setError(null)
 
-    const { error: profileError } = await supabase
-      .from("profiles")
-      .update({ department: departmentDraft })
-      .eq("id", assignAuthority.id)
+    const {
+      data: { session },
+      error: sessionError,
+    } = await supabase.auth.getSession()
 
-    if (!profileError) {
-      await supabase
-        .from("complaints")
-        .update({ assigned_department: departmentDraft })
-        .eq("assigned_officer_id", assignAuthority.id)
-        .in("status", activeStatuses)
+    if (sessionError || !session?.access_token) {
+      setError("You must be logged in as admin")
+      setSaving(false)
+      return
     }
 
-    if (profileError) {
-      setError(profileError.message || "Failed to assign department")
+    const response = await fetch("/api/admin/authorities", {
+      method: "PATCH",
+      headers: {
+        "Content-Type": "application/json",
+        Authorization: `Bearer ${session.access_token}`,
+      },
+      body: JSON.stringify({ authority_id: assignAuthority.id, department: departmentDraft }),
+    })
+
+    const payload = (await response.json().catch(() => null)) as { error?: string } | null
+
+    if (!response.ok) {
+      setError(payload?.error || "Failed to assign department")
       setSaving(false)
       return
     }
