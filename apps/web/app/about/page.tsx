@@ -173,11 +173,11 @@ export default function AboutPage() {
             <div
               className={`w-20 h-20 md:w-24 md:h-24 ${isDark ? "bg-[#e9ddce]" : "bg-[#1c1612]"}`}
               style={{
-                WebkitMaskImage: "url(/Emblem.svg)",
+                WebkitMaskImage: "url(/logo.svg)",
                 WebkitMaskSize: "contain",
                 WebkitMaskRepeat: "no-repeat",
                 WebkitMaskPosition: "center",
-                maskImage: "url(/Emblem.svg)",
+                maskImage: "url(/logo.svg)",
                 maskSize: "contain",
                 maskRepeat: "no-repeat",
                 maskPosition: "center",

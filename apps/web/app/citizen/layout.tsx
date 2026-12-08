@@ -249,11 +249,11 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
         <div
           className="w-10 h-10 lg:w-[42px] lg:h-[42px] bg-[#C9A84C]"
           style={{
-            WebkitMaskImage: 'url(/Emblem.svg)',
+            WebkitMaskImage: 'url(/logo.svg)',
             WebkitMaskSize: 'contain',
             WebkitMaskRepeat: 'no-repeat',
             WebkitMaskPosition: 'center',
-            maskImage: 'url(/Emblem.svg)',
+            maskImage: 'url(/logo.svg)',
             maskSize: 'contain',
             maskRepeat: 'no-repeat',
             maskPosition: 'center',

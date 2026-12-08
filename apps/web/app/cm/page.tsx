@@ -36,8 +36,8 @@ export default function CMCommandCenterPage() {
   const { theme } = useTheme();
   const isDark = theme === "dark";
 
-  const [timeStr, setTimeStr] = useState("10:42 AM");
-  const [dateStr, setDateStr] = useState("June 16, 2026");
+  const [timeStr, setTimeStr] = useState("");
+  const [dateStr, setDateStr] = useState("");
 
   // Navigation state machine: Delhi -> Zone -> Ward
   const [view, setView] = useState<ViewLevel>("delhi");

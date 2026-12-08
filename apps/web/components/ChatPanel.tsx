@@ -1870,11 +1870,11 @@ export default function ChatPanel({ onClose: _onClose }: { onClose?: () => void 
             <div
               className="w-20 h-20 bg-[#C9A84C]"
               style={{
-                WebkitMaskImage: 'url(/Emblem.svg)',
+                WebkitMaskImage: 'url(/logo.svg)',
                 WebkitMaskSize: 'contain',
                 WebkitMaskRepeat: 'no-repeat',
                 WebkitMaskPosition: 'center',
-                maskImage: 'url(/Emblem.svg)',
+                maskImage: 'url(/logo.svg)',
                 maskSize: 'contain',
                 maskRepeat: 'no-repeat',
                 maskPosition: 'center',
@@ -1931,11 +1931,11 @@ export default function ChatPanel({ onClose: _onClose }: { onClose?: () => void 
             <div
               className="w-32 h-32 bg-[#C9A84C] shrink-0 transition-all duration-500"
               style={{
-                WebkitMaskImage: 'url(/Emblem.svg)',
+                WebkitMaskImage: 'url(/logo.svg)',
                 WebkitMaskSize: 'contain',
                 WebkitMaskRepeat: 'no-repeat',
                 WebkitMaskPosition: 'center',
-                maskImage: 'url(/Emblem.svg)',
+                maskImage: 'url(/logo.svg)',
                 maskSize: 'contain',
                 maskRepeat: 'no-repeat',
                 maskPosition: 'center',

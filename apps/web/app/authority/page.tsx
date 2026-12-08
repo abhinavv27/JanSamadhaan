@@ -2,6 +2,8 @@
 "use client"
 
 import { useCallback, useEffect, useState } from "react"
+import Link from "next/link"
+import { Building2, RefreshCw } from "lucide-react"
 import { supabase } from "@/src/lib/supabase"
 import {
   buildDayBuckets,
@@ -261,6 +263,47 @@ export default function AuthorityDashboardPage() {
 
   return (
     <div className="space-y-4">
+      <header className="flex flex-col gap-3 rounded-2xl border border-gray-100 bg-white px-5 py-4 dark:border-[#2a2a2a] dark:bg-[#161616] sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex items-center gap-3">
+          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#C9A84C]/15 text-[#C9A84C]">
+            <Building2 size={20} />
+          </div>
+          <div>
+            <div className="flex flex-wrap items-center gap-2">
+              <h1 className="text-lg font-bold tracking-tight text-gray-900 dark:text-white">
+                Authority Command Center
+              </h1>
+              {department && (
+                <span className="rounded-full bg-[#C9A84C]/15 px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wide text-[#9a7b2c] dark:text-[#C9A84C]">
+                  {department}
+                </span>
+              )}
+            </div>
+            <p className="text-xs text-gray-500 dark:text-gray-400">
+              Department-scoped grievance queue, SLA tracking, and worker dispatch.
+            </p>
+          </div>
+        </div>
+
+        <div className="flex items-center gap-2">
+          <Link
+            href="/authority/track"
+            className="inline-flex items-center rounded-xl border border-gray-200 px-3 py-1.5 text-xs font-semibold text-gray-700 transition hover:bg-gray-50 dark:border-[#2a2a2a] dark:text-gray-300 dark:hover:bg-[#1e1e1e]"
+          >
+            Track Tickets
+          </Link>
+          <button
+            type="button"
+            onClick={() => void load()}
+            disabled={loading}
+            className="inline-flex items-center gap-1.5 rounded-xl bg-[#C9A84C] px-3.5 py-1.5 text-xs font-semibold text-white shadow-sm transition hover:bg-[#b2933f] disabled:opacity-60"
+          >
+            <RefreshCw size={13} className={loading ? "animate-spin" : ""} />
+            {loading ? "Syncing..." : "Refresh"}
+          </button>
+        </div>
+      </header>
+
       <AuthorityStatsCards stats={stats} loading={loading} error={error} />
 
       <div className="grid grid-cols-1 gap-6 xl:grid-cols-3">

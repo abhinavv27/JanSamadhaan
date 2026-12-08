@@ -160,11 +160,11 @@ export default function Header({
               className="w-10 h-10"
               style={{
                 backgroundColor: 'currentColor',
-                WebkitMaskImage: 'url(/Emblem.svg)',
+                WebkitMaskImage: 'url(/logo.svg)',
                 WebkitMaskSize: 'contain',
                 WebkitMaskRepeat: 'no-repeat',
                 WebkitMaskPosition: 'center',
-                maskImage: 'url(/Emblem.svg)',
+                maskImage: 'url(/logo.svg)',
                 maskSize: 'contain',
                 maskRepeat: 'no-repeat',
                 maskPosition: 'center',

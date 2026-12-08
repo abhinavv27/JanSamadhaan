@@ -47,7 +47,7 @@ export const metadata: Metadata = {
         url: "http://localhost:3000/icon.png",
         width: 800,
         height: 600,
-        alt: "Jan Samadhan Emblem",
+        alt: "JanSamadhan Logo",
       },
     ],
     locale: "en_IN",
