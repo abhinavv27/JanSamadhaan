@@ -1,22 +1,23 @@
 <div align="center">
 
-<!-- Logo: Use the JanSamadhan emblem SVG here -->
-<img src="./Emblem_rm.svg" alt="JanSamadhan Emblem" width="80" height="130" />
+<!-- Logo: add your own project logo here, e.g. <img src="./logo.svg" alt="JanSamadhan" width="120" />
+     Note: do not use the State Emblem of India; its use is legally restricted. -->
 
 # JanSamadhan
 
 ### *जन समाधान — Citizen Resolution Platform*
 
-**A Production-Ready Smart Civic Grievance Management System for India**
+**A Smart Civic Grievance Management System for India**
 
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-localhost:3000-D4AF37?style=for-the-badge)](http://localhost:3000/)
 [![Next.js](https://img.shields.io/badge/Next.js_15-000000?style=for-the-badge&logo=nextdotjs)](https://nextjs.org/)
 [![Supabase](https://img.shields.io/badge/Supabase_+_PostGIS-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![Gemini](https://img.shields.io/badge/Gemini_AI_(Paid_API)-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/)
+[![Gemini](https://img.shields.io/badge/Gemini_AI-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/)
 [![DIGIPIN](https://img.shields.io/badge/DIGIPIN-India_Post_Standard-FF6600?style=for-the-badge)](https://www.indiapost.gov.in/)
 
-> **Hackathon Submission · November 2026 · Abhinav**
+> **Hackathon Submission · 2026 · Abhinav**
+>
+> Independent project. Not affiliated with or endorsed by any government body.
 
 *Every complaint is a contract between a citizen and their government.*
 *JanSamadhan makes that contract **visible, enforceable, and measurable.***
@@ -32,75 +33,74 @@
 ## 📋 Table of Contents
 
 1. [Problem Statement](#-problem-statement)
-2. [Why JanSamadhan is Different](#-why-jansamadhan-is-different)
-3. [December 2026 Feature Update](#-december-2026-feature-update)
-4. [The 5 Major Portals & Command Center](#-the-5-major-portals--command-center)
-5. [Setup Guide](#-setup-guide)
-6. [How To Start (Local Runtime)](#-how-to-start-local-runtime)
+2. [Cost-Effective Model Infrastructure](#-cost-effective-model-infrastructure--token-optimization)
+3. [Why JanSamadhan is Different](#-why-jansamadhan-is-different)
+4. [December 2026 Feature Update](#-december-2026-feature-update)
+5. [The 5 Major Portals & Command Center](#️-the-5-major-portals--command-center)
+6. [Setup Guide](#️-setup-guide)
 7. [Citizen Flow — Filing a Complaint](#-citizen-flow--filing-a-complaint)
    - [Seva Chatbot (Gemini AI — Primary Path)](#-seva-chatbot--gemini-ai--primary-path)
    - [Manual Submission (Secondary Path)](#-manual-submission-secondary-path)
    - [Location Pin & DIGIPIN](#-location-pin--digipin)
    - [How a Ticket is Generated](#-how-a-ticket-is-generated)
-8. [WhatsApp Bot Integration (Multilingual Civic Assistant)](#-whatsapp-bot-integration-multilingual-civic-assistant)
-9. [Complaint Categories (42+ across 9 Delhi Zones)](#-complaint-categories-42-across-9-delhi-zones)
-10. [Department Mapping (Category to Authority)](#-department-mapping-category-to-authority)
-11. [Authority Flow](#-authority-flow--department-scoped-no-overlap)
+8. [WhatsApp Bot Integration](#-whatsapp-bot-integration-multilingual-civic-assistant)
+9. [Complaint Categories](#️-complaint-categories-43-across-10-delhi-jurisdiction-bodies)
+10. [Department Mapping](#-department-mapping-category-to-authority)
+11. [Authority Flow](#️-authority-flow--department-scoped-no-overlap)
 12. [Worker Flow](#-worker-flow)
 13. [Admin Flow](#️-admin-flow)
-14. [SLA & Escalation Engine](#-sla--escalation-engine)
-15. [2022 Delhi Ward-Wise Spatial Data (PostGIS)](#-2022-delhi-ward-wise-spatial-data-postgis)
+14. [SLA & Escalation Engine](#️-sla--escalation-engine)
+15. [2022 Delhi Ward-Wise Spatial Data](#️-2022-delhi-ward-wise-spatial-data-postgis)
 16. [Application Architecture](#️-application-architecture)
 17. [API Reference](#-api-reference)
 18. [Security Design](#-security-design)
 19. [Compatibility](#-compatibility)
-20. [Roadmap](#-roadmap)
+20. [Roadmap](#️-roadmap--national-deployment)
 
 ---
 
 ## 🚨 Problem Statement
 
-India has over **4,000 urban local bodies**, 28 state governments, and hundreds of civic departments — all operating **siloed grievance systems** with no interoperability.
+India has over **4,000 urban local bodies**, 28 state governments, and hundreds of civic departments, each operating its own grievance system with limited interoperability.
 
 | Pain Point | Reality |
 |---|---|
 | **No single window** | Citizens must know *which* portal to use for *which* issue |
-| **Zero visibility** | Complaints disappear — no updates, no timelines |
+| **Limited visibility** | Complaints often go without updates or timelines |
 | **Duplicate filings** | 50 citizens report the same pothole → 50 noise entries |
-| **Language barrier** | Most portals require English, excluding 800M+ Hindi speakers |
-| **No spatial intelligence** | Authorities can't see complaint clusters or hotspot zones |
-| **Worker context gap** | Workers get vague assignments — no photos, no GPS, no SLA |
-| **Jurisdictional overlap** | MCD, NDMC, DJB, PWD — complaints land in the wrong department |
+| **Language barrier** | Many portals assume English, excluding hundreds of millions of citizens |
+| **No spatial intelligence** | Authorities can't easily see complaint clusters or hotspot zones |
+| **Worker context gap** | Workers get vague assignments: no photos, no GPS, no SLA |
+| **Jurisdictional overlap** | MCD, NDMC, DJB, PWD: complaints can land in the wrong department |
 
-> 📊 A **2023 CAG report** found that **34% of CPGRAMS complaints are closed without action.**
-
-**The result:** chronic under-resolution, citizen frustration, and government departments that cannot measure their own performance.
+**The result:** under-resolution, citizen frustration, and departments that struggle to measure their own performance.
 
 ---
 
 ## 🧠 Cost-Effective Model Infrastructure & Token Optimization
 
-Because of our structured WhatsApp layer and proper JSON input and output, we have substantially achieved the best possible cost-to-complaint ratio. JanSamadhan operates an extremely cost-optimized AI inference flow powered by a high-speed primary Multimodal LLM (with a secondary fallback model for high resilience), which allows the system to achieve a massive cost advantage over legacy grievance portals.
+Because of our structured WhatsApp layer and proper JSON input and output, the AI cost per complaint stays very low. JanSamadhan runs a cost-optimized inference flow powered by a high-speed primary multimodal LLM (with a secondary fallback model for resilience).
+
+> **Note:** All figures below are **estimates** based on Gemini Flash-class pricing at the time of writing and the token counts shown. Check current pricing before relying on them.
 
 ### 1. WhatsApp & Seva Chatbot Cost Breakdown (Per Complaint)
 A typical civic complaint is processed in two stages (Conversational Chat and Multimodal Image Classification):
 
-| Step | LLM Input Type | Input Tokens | Output Tokens | API Cost Basis (USD) | Cost in INR (per complaint) |
+| Step | LLM Input Type | Input Tokens | Output Tokens | API Cost Basis (USD) | Est. Cost in INR (per complaint) |
 |---|---|---|---|---|---|
 | **Step 1: Text Intake / Chat** | Conversational prompt, system taxonomy context, and history | ~1,500 | ~150 | Input: $0.075 / 1M tokens<br>Output: $0.30 / 1M tokens | **~₹0.012** (1.2 paise) |
 | **Step 2: Image Analysis** | Multimodal prompt with image + categories list | ~1,458 (incl. 258 image tokens) | ~100 | Input: $0.075 / 1M tokens<br>Output: $0.30 / 1M tokens | **~₹0.011** (1.1 paise) |
 | **Total Cumulative Cost** | Full chat intake & image classification sequence | **~3,000** | **~250** | — | **~₹0.023** (less than 3 paise) |
 
 ### 2. How the Multimodal Model Bills Image Analysis
-The underlying LLM charges flat token rates for image payloads based on input dimensions rather than expensive per-image compute. A standard complaint photo corresponds to exactly **258 tokens**. At the primary model's rate of `$0.075 / 1M input tokens`, the actual inference cost to visually classify potholes, garbage, or broken lighting is **₹0.0016** (about `0.15 paise`), making real-time spatial analysis viable at national-scale volumes.
+The underlying LLM charges flat token rates for image payloads based on input dimensions rather than expensive per-image compute. A standard complaint photo corresponds to about **258 tokens**. At the primary model's rate of `$0.075 / 1M input tokens`, the estimated cost to visually classify potholes, garbage, or broken lighting is about **₹0.0016** (roughly `0.15 paise`), which makes real-time image analysis viable at high volumes.
 
-### 3. Infrastructure Cost Comparison at Scale
-Thanks to serverless optimization, containerized portability, and the model's negligible token cost, JanSamadhan's infrastructure cost drops significantly as the platform scales compared to legacy manual processing:
+### 3. Estimated Infrastructure Cost at Scale
+With serverless optimization and containerized portability, estimated cloud infrastructure cost per grievance falls as the platform scales:
 
-- **1-Ward Pilot Baseline**: **₹10.62** per grievance (cloud infra only)
-- **20-Ward Delhi Pilot**: **₹6.43** per grievance (cloud infra only)
-- **250-Ward Scale (Delhi-wide)**: **₹3.52** per grievance (cloud infra only)
-- **Legacy Portals (CPGRAMS / Conventional DARPG)**: Costs **₹83 – ₹250** per grievance due to manual routing administrative overhead and legacy software licensing.
+- **1-Ward Pilot Baseline**: ~**₹10.62** per grievance (cloud infra only)
+- **20-Ward Delhi Pilot**: ~**₹6.43** per grievance (cloud infra only)
+- **250-Ward Scale (Delhi-wide)**: ~**₹3.52** per grievance (cloud infra only)
 
 ---
 
@@ -108,15 +108,15 @@ Thanks to serverless optimization, containerized portability, and the model's ne
 
 | Feature | How It Works |
 |---|---|
-| 🗺️ **DIGIPIN Integration** | India's official 10-char location code (Dept of Posts). Every complaint gets a permanent, government-standard address — works even offline |
-| 🤖 **Seva — Gemini AI Chatbot** | Citizens describe issues in Hindi or English via natural language. Gemini classifies category, severity, and auto-fills the form — no form literacy needed |
+| 🗺️ **DIGIPIN Integration** | India's official 10-char location code (Dept of Posts). Every complaint gets a permanent, government-standard address. The code is computed from GPS, so encoding works without an internet connection |
+| 🤖 **Seva — Gemini AI Chatbot** | Citizens describe issues in Hindi or English via natural language. Gemini classifies category, severity, and auto-fills the form, so no form literacy is needed |
 | 📍 **Movable Location Pin** | GPS auto-detects position; citizen can drag the map pin to correct it precisely. DIGIPIN re-encodes on every pin drop |
-| 🗳️ **Community Severity Escalation** | Citizens upvote complaints. 10+ votes → +1 severity level. 50+ votes → force L4 Critical. Crowd intelligence replaces bureaucratic triage |
+| 🗳️ **Community Severity Escalation** | Citizens upvote complaints. 10+ votes → +1 severity level. 50+ votes → force L4 Critical. Crowd intelligence supplements manual triage |
 | 🔍 **PostGIS Duplicate Detection** | 20-metre radius check prevents spam *before* submission. Citizen is shown existing complaints and can upvote instead |
-| 🏢 **Department-Scoped Authority Views** | Each authority only sees complaints from **their department**. Zero cross-department leakage — the #1 problem with CPGRAMS in India |
-| 🔒 **ENUM State Machine in DB** | `complaint_status`, `severity_level`, `worker_availability` are PostgreSQL ENUMs. Invalid transitions are impossible even if someone bypasses the app |
+| 🏢 **Department-Scoped Authority Views** | Each authority only sees complaints from **their department**, enforced at the database level, so there is no cross-department visibility |
+| 🔒 **ENUM State Machine in DB** | `complaint_status`, `severity_level`, `worker_availability` are PostgreSQL ENUMs. Invalid values and transitions are rejected at the database level even if the app is bypassed |
 | 🤖 **Cloudflare Turnstile** | Bot-spam prevention on complaint submission and login to prevent fake complaint flooding |
-| 📋 **Immutable Audit Trail** | Every status change is logged to `ticket_history`. Citizens see public trail; authorities see internal notes. Tamper-proof |
+| 📋 **Audit Trail** | Every status change is logged to `ticket_history`. Citizens see the public trail; authorities see internal notes |
 
 ---
 
@@ -124,8 +124,8 @@ Thanks to serverless optimization, containerized portability, and the model's ne
 
 ### 1. Smart Notification Deep Links (Email + WhatsApp)
 - Notification links now open the **exact ticket detail page** directly:
-    - `http://localhost:3000/citizen/tickets/details?id=<complaint_uuid>`
-- Backend now supports deployed-domain link control through `FRONTEND_BASE_URL`.
+    - `<FRONTEND_BASE_URL>/citizen/tickets/details?id=<complaint_uuid>`
+- Backend supports deployed-domain link control through `FRONTEND_BASE_URL`.
 - Implemented for complaint emails, WhatsApp closure-confirmation pings, and guided citizen follow-up.
 - WhatsApp bot flow supports menu-driven reporting, image-first intake, location capture, status lookup, and account linking.
 
@@ -163,16 +163,18 @@ Thanks to serverless optimization, containerized portability, and the model's ne
 
 ## 🖥️ The 5 Major Portals & Command Center
 
-### Portal Access Credentials
+### Portal Access
 
-| Role | Portal | Email | Password | Access Method |
-|---|---|---|---|---|
-| 👤 **Citizen** | `/citizen` (Home) | *Login via Google* | — | Click "Sign in with Google" — auto-assigns Citizen role |
-| 🏛️ **Authority** | `/authority` | `authority@gmail.com` | `Test1234!` | Email + Password login + Sign in with Google|
-| 👷 **Worker** | `/worker` | `worker@gmail.com` | `Test1234!` | Email + Password login + Sign in with Google|
-| ⚙️ **Admin** | `/admin` | `hackathondb@gmail.com` | `Test1234!` | Email + Password login + Sign in with Google|
-| 👑 **Chief Minister** | `/cm` | *Public / Closed loop* | — | Directly monitor city and regional health score performance |
+| Role | Portal | Access Method |
+|---|---|---|
+| 👤 **Citizen** | `/citizen` (Home) | Click "Sign in with Google" (auto-assigns Citizen role), or sign up manually |
+| 🏛️ **Authority** | `/authority` | Email + password, or Google sign-in. Accounts are invited by an Admin |
+| 👷 **Worker** | `/worker` | Email + password, or Google sign-in. Accounts are invited by an Admin |
+| ⚙️ **Admin** | `/admin` | Email + password, or Google sign-in |
+| 👑 **Chief Minister** | `/cm` | Public / closed loop. Directly monitor city and regional health score performance |
 
+> **Demo accounts:** Test credentials for the Authority, Worker and Admin portals are shared privately with reviewers and are intentionally not published in this repository.
+>
 > **Note:** Citizens can also sign up manually by clicking "Sign Up", filling the form, and selecting the **Citizen** radio button to assign their role. Admin can invite new Authority and Worker accounts directly from the Admin Dashboard.
 
 ---
@@ -183,10 +185,10 @@ Thanks to serverless optimization, containerized portability, and the model's ne
 The public-facing Progressive Web App. Citizens can file complaints via the **Seva chatbot** (primary) or a manual form, track their ticket status in real-time, view complaints on an interactive map, upvote community issues, and rate resolved complaints.
 
 #### 🏛️ Authority Dashboard
-A department-scoped dashboard. Authorities only see complaints belonging to their assigned department. They can review tickets, add internal notes, escalate complaints, and assign work to available field workers — all filtered to prevent jurisdictional overlap.
+A department-scoped dashboard. Authorities only see complaints belonging to their assigned department. They can review tickets, add internal notes, escalate complaints, and assign work to available field workers, all filtered to prevent jurisdictional overlap.
 
 #### 👷 Worker Dashboard
-A mobile-optimised field interface. Workers see only their assigned complaints. They update status (in progress → resolved), upload proof photos, and navigate to job sites via Google Maps integration.
+A mobile-optimised field interface. Workers see only their assigned complaints. They update status (in progress → pending_closure / resolved), upload proof photos, and navigate to job sites via Google Maps integration.
 
 #### ⚙️ Admin Panel
 Full platform control. Admins can view all complaints across all departments, manage the spatial map view, assign workers, invite new Authority/Worker accounts, view SLA breach reports, and generate AI-powered analytics summaries.
@@ -203,19 +205,19 @@ A high-level command center for the Chief Minister and city executives. Features
 - **Node.js** v18+
 - **Python** 3.10+
 - **Supabase** project (free tier works)
-- **Google Gemini API key** (paid plan required — see note below)
+- **Google Gemini API key** (billed plan recommended, with budget alerts and per-key quota caps)
 - **Mappls Maps API key**
 - **Turnstile site key** (Cloudflare)
 
-> ⚠️ **Gemini API Key must use a billed plan.** JanSamadhan does not assume Gemini free-tier availability. Use budget alerts and per-key quota caps to control spend during demos and production usage. See [API Reference](#-api-reference) for deployment guidance.
+> ⚠️ JanSamadhan does not assume Gemini free-tier availability. If quota is hit, the app falls back to the manual complaint form.
 
 ---
 
 ### Step 1 — Clone the Repository
 
 ```bash
-git clone https://github.com/your-org/jansamadhan
-cd jansamadhan
+git clone https://github.com/abhinavv27/JanSamadhaan
+cd JanSamadhaan
 ```
 
 ### Step 2 — Configure Environment Variables
@@ -232,7 +234,7 @@ cp .env.example .env.local
 | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Public anon key for client-side calls |
 | `SUPABASE_SERVICE_ROLE_KEY` | Service role key for server-side admin operations |
 | `SUPABASE_SERVICE_KEY` | Optional fallback service key used by some backend modules |
-| `GEMINI_API_KEY` | Google Gemini API key (paid plan) |
+| `GEMINI_API_KEY` | Google Gemini API key |
 | `GEMINI_PRIMARY_MODEL` | Optional override for primary Gemini model |
 | `GEMINI_FALLBACK_MODEL` | Optional fallback Gemini model on quota/model errors |
 | `MAPPLS_API_KEY` | Mappls Maps API for India geocoding |
@@ -260,7 +262,7 @@ Run the SQL blocks in your Supabase SQL editor **in order**:
 5. Create all 8 trigger functions and attach them
 6. Create all 9 RPC functions
 7. Enable RLS and create all 28 policies
-8. Seed 43 categories across 9 Delhi authority zones
+8. Seed 43 categories across the Delhi authority zones
 9. Create `complaints-media` storage bucket from the Supabase Dashboard UI
 
 ### Step 4 — Install Dependencies
@@ -322,21 +324,9 @@ Manual runtime endpoints:
 
 ---
 
-## 🚀 How To Start (Local Runtime)
-
-If you want the fastest local bring-up, run:
-
-```bash
-docker compose up --build
-```
-
-If you want per-service debugging, run frontend/backend/AI service in separate terminals using Step 6 above.
-
----
-
 ## 🧭 Citizen Flow — Filing a Complaint
 
-There are two ways a citizen can submit a complaint. The chatbot is the **primary, recommended path** — it's faster, smarter, and eliminates form-filling entirely.
+There are two ways a citizen can submit a complaint. The chatbot is the **primary, recommended path**: it's faster, smarter, and removes the need to fill in a long form.
 
 ```mermaid
 flowchart TD
@@ -382,7 +372,7 @@ flowchart TD
 
 ### 💬 Seva Chatbot — Gemini AI (Primary Path)
 
-**Seva** is JanSamadhan's AI-powered complaint assistant, built on **Google Gemini** (paid API). It transforms complaint filing from "fill a 10-field form" to "just tell me what happened."
+**Seva** is JanSamadhan's AI-powered complaint assistant, built on **Google Gemini**. It turns complaint filing from "fill a 10-field form" into "just tell me what happened."
 
 #### What Seva Does
 
@@ -390,8 +380,8 @@ flowchart TD
 - Uses Gemini's agentic reasoning to classify the complaint into one of **43 categories**
 - Suggests the correct **severity level (L1–L4)** based on urgency language
 - Identifies the **responsible authority** (e.g., "broken metro escalator" → DMRC)
-- **Auto-fills the complaint form** — citizen just confirms and submits
-- Conducts **multi-turn conversation** — asks clarifying questions if input is ambiguous
+- **Auto-fills the complaint form**, so the citizen just confirms and submits
+- Conducts **multi-turn conversation** and asks clarifying questions if input is ambiguous
 - Stores intent and session data in the `seva_queries` table for analytics
 
 #### Example Conversation
@@ -413,8 +403,6 @@ Seva:     "✅ Complaint filed. Your ticket number is DL-2026-00312.
            You can track it live on your dashboard."
 ```
 
-> 🔑 **Gemini billing model:** JanSamadhan assumes a billed Gemini API key with explicit quota caps and budget alerts. This avoids dependency on changing free-tier availability while keeping runtime predictable for demos and production.
-
 ---
 
 ### 📝 Manual Submission (Secondary Path)
@@ -422,7 +410,7 @@ Seva:     "✅ Complaint filed. Your ticket number is DL-2026-00312.
 For citizens who prefer the form approach, every field that Seva fills automatically is available manually:
 
 1. Enter complaint title and description
-2. Select a category from the 42+ category tree
+2. Select a category from the 43-category tree
 3. Set severity level (L1 Low → L4 Critical)
 4. Attach up to one photo (HEIC/JPEG/PNG, 5MB limit)
 5. Confirm location on the map (see below)
@@ -431,7 +419,7 @@ For citizens who prefer the form approach, every field that Seva fills automatic
 
 ### 📍 Location Pin & DIGIPIN
 
-Location accuracy is critical for civic complaints. JanSamadhan solves this with a two-step location confirmation:
+Location accuracy is critical for civic complaints. JanSamadhan solves this with a multi-step location confirmation:
 
 ```
 Step 1: GPS auto-detection
@@ -452,7 +440,7 @@ Step 3: DIGIPIN encoding
 
 #### What is DIGIPIN?
 
-**DIGIPIN (Digital Postal Index Number)** is India's official location coding system developed by the **Department of Posts, Government of India**. It encodes any GPS coordinate into a **10-character alphanumeric code** that identifies a **4m × 4m area** anywhere in India.
+**DIGIPIN (Digital Postal Index Number)** is India's location coding system developed by the **Department of Posts, Government of India**. It encodes any GPS coordinate into a **10-character alphanumeric code** that identifies a **4m × 4m area** anywhere in India.
 
 ```
 Example:  28.6315°N, 77.2167°E  →  39J-948-H2PK
@@ -460,17 +448,17 @@ Example:  28.6315°N, 77.2167°E  →  39J-948-H2PK
 
 | Why DIGIPIN matters in JanSamadhan |
 |---|
-| Works in areas **without street names** — slums, villages, new colonies |
-| **Works offline** — DIGIPIN is calculated from GPS, no internet needed |
-| Field workers can navigate to a **4m × 4m square** — no address ambiguity |
-| Survives **address renaming and subdivision** — permanent identifier |
+| Works in areas **without street names**: slums, villages, new colonies |
+| **Pure algorithm**: the code is calculated from GPS coordinates, with no external API call needed |
+| Field workers can navigate to a **4m × 4m square** with no address ambiguity |
+| Survives **address renaming and subdivision** as a permanent identifier |
 | Enables **zone/ward-level aggregates** by DIGIPIN prefix for analytics |
 
 ---
 
 ### 🎫 How a Ticket is Generated
 
-Once the location is confirmed and reCAPTCHA passes, the system runs a sequence of automatic operations:
+Once the location is confirmed and Turnstile verification passes, the system runs a sequence of automatic operations:
 
 ```
 1. PostGIS duplicate check (ST_DWithin 20m radius)
@@ -489,13 +477,13 @@ Once the location is confirmed and reCAPTCHA passes, the system runs a sequence 
 6. Citizen receives confirmation with ticket ID
 ```
 
-The ticket ID sequence is guaranteed unique via a PostgreSQL `SEQUENCE` — no race conditions possible.
+The ticket ID sequence is generated by a PostgreSQL `SEQUENCE`, which guarantees unique IDs under concurrent submissions.
 
 ---
 
 ## 💬 WhatsApp Bot Integration (Multilingual Civic Assistant)
 
-JanSamadhan includes a fully-featured, production-ready WhatsApp Chatbot that acts as a conversational ingress channel for citizens. Integrated directly with the Meta Cloud API and backed by our FastAPI service and Redis session management, it simplifies civic reporting.
+JanSamadhan includes a WhatsApp chatbot that acts as a conversational ingress channel for citizens. Integrated directly with the Meta Cloud API and backed by our FastAPI service and Redis session management, it simplifies civic reporting.
 
 ### 🌟 Key Capabilities
 - **Multilingual Support**: Supports 10 regional Indian languages (English, Hindi, Tamil, Telugu, Kannada, Malayalam, Bengali, Marathi, Gujarati, Punjabi). Language selection is handled dynamically via WhatsApp Interactive List Messages.
@@ -509,9 +497,9 @@ JanSamadhan includes a fully-featured, production-ready WhatsApp Chatbot that ac
 
 ---
 
-## 🗂️ Complaint Categories (42+ across 9 Delhi Zones)
+## 🗂️ Complaint Categories (43 across 10 Delhi Jurisdiction Bodies)
 
-JanSamadhan covers **42+ complaint types** spanning **9 Delhi jurisdiction bodies**: DMRC, NHAI, PWD, MCD, NDMC, DJB, DISCOM, Delhi Police, Forest Dept, and DPCC.
+JanSamadhan covers **43 complaint types** spanning **10 Delhi jurisdiction bodies**: DMRC, NHAI, PWD, MCD, NDMC, DJB, DISCOM, Delhi Police, Forest Dept, and DPCC.
 
 | 🏗️ Category | Child Issues Covered |
 |---|---|
@@ -553,11 +541,11 @@ Routing behavior:
 
 ## 🏛️ Authority Flow — Department-Scoped, No Overlap
 
-> **This solves one of India's biggest governance problems.**
+> **This addresses a common governance problem: unclear ownership between departments.**
 
-In existing systems like CPGRAMS, MCD portal, and DJB portal — complaints from all departments are visible to everyone. An MCD officer can see DJB complaints. A PWD officer sees DMRC tickets. This causes confusion, misrouting, and no accountability.
+When complaints from all departments sit in a shared pool, officers can see tickets that belong to other departments. That causes confusion, misrouting, and weak accountability.
 
-**JanSamadhan enforces strict department isolation at the database level.**
+**JanSamadhan enforces department isolation at the database level.**
 
 ```mermaid
 flowchart TD
@@ -588,10 +576,10 @@ flowchart TD
 #### Why Department Isolation Matters
 
 ```
-❌  WITHOUT JanSamadhan:
-    Sewer overflow reported → lands in PWD dashboard →
-    PWD says "not our problem" → DJB never sees it →
-    Complaint dies
+❌  WITHOUT department isolation:
+    Sewer overflow reported → lands in the wrong department's queue →
+    "not our problem" → the owning department never sees it →
+    Complaint stalls
 
 ✅  WITH JanSamadhan:
     Sewer overflow reported → Seva/category maps to DJB →
@@ -599,7 +587,7 @@ flowchart TD
     Clear ownership, clear accountability
 ```
 
-**Row-Level Security (RLS)** enforces this at the PostgreSQL layer — not the frontend. Even if someone bypasses the app UI, the database will block cross-department access.
+**Row-Level Security (RLS)** enforces this at the PostgreSQL layer, not the frontend. Even if someone bypasses the app UI, the database blocks cross-department access.
 
 ---
 
@@ -625,8 +613,8 @@ flowchart TD
     J -->|Yes| K[📸 Upload proof photo\nStored in complaints-media/resolution/]
     J -->|Needs escalation| L[Flag for authority\nStatus → escalated]
     
-    K --> M[Update status: Resolved]
-    M --> N[✅ DB trigger fires automatically:\n• Worker availability → available\n• current_complaint → NULL\n• resolved_at timestamp set]
+    K --> M[Update status: Pending Closure]
+    M --> N[✅ Citizen confirms or reopens;\nDB trigger updates worker availability\nand resolved_at on resolution]
     N --> O[Worker ready for next assignment]
     
     L --> P[Authority reviews escalation]
@@ -661,7 +649,7 @@ Admin Capabilities:
 ├── View SLA breach dashboard — complaints past deadline
 ├── Trigger manual escalation
 ├── Access AI analytics summary (Gemini-generated weekly report)
-└── Full audit trail — all 28 RLS policies still logged
+└── Review the full ticket_history audit trail
 ```
 
 ---
@@ -688,7 +676,7 @@ Citizens collectively upgrade complaint priority through upvotes:
 | 25 – 49 | +2 levels | L2 → L4 | L3 → L4 |
 | 50+ | Force L4 Critical | L2 → L4 | L3 → L4 |
 
-> Severity can **never go down** — `effective_severity` is always ≥ `severity`.  
+> Severity can **never go down**: `effective_severity` is always ≥ `severity`.  
 > At **15+ upvotes**, the `possible_duplicate` flag is raised for admin review.
 
 ### Auto-Escalation on SLA Breach
@@ -717,22 +705,27 @@ stateDiagram-v2
     assigned --> in_progress : Worker starts work
     assigned --> escalated : SLA breached
 
-    in_progress --> resolved : Work completed + proof photo
+    in_progress --> pending_closure : Worker completes + proof photo
     in_progress --> escalated : SLA breached
+
+    pending_closure --> resolved : Citizen confirms resolution
+    pending_closure --> reopened : Citizen reopens
+    pending_closure --> in_progress : Citizen rejects closure
 
     escalated --> under_review : Admin re-reviews
 
-    resolved --> under_review : Citizen reopens (max 2 times\nwithin 72h window)
+    resolved --> reopened : Citizen reopens (max 2 times\nwithin 72h window)
+    reopened --> in_progress : Worker resumes work
     rejected --> [*] : Terminal state
 ```
 
-> The `enforce_status_transition()` trigger runs **BEFORE** every status `UPDATE` and raises a PostgreSQL exception for any invalid transition. This cannot be bypassed from the frontend.
+> The `enforce_status_transition()` trigger runs **BEFORE** every status `UPDATE` in Supabase and raises a PostgreSQL exception for any invalid transition, so invalid transitions are blocked at the database level and not only in the frontend. The transitions above also reflect `canTransitionStatus()` in `apps/web/app/api/complaints/route.ts` and `TicketDetailClient.tsx`.
 
 ---
 
 ## 🗺️ 2022 Delhi Ward-Wise Spatial Data (PostGIS)
 
-For high-granularity spatial analysis, JanSamadhan leverages the official **2022 Delhi Ward Delimitation Boundary Dataset** containing **250 unified municipal wards** mapped to the **12 administrative MCD zones**:
+For high-granularity spatial analysis, JanSamadhan leverages the **2022 Delhi Ward Delimitation Boundary Dataset** containing **250 unified municipal wards** mapped to the **12 administrative MCD zones**:
 
 ```
 250 Wards (Unified Delhi 2022) ──> Grouped into ──> 12 MCD Administrative Zones
@@ -747,6 +740,8 @@ For high-granularity spatial analysis, JanSamadhan leverages the official **2022
   - Total Ward Population statistics (e.g., `totalpop`)
   - SC Population statistics (e.g., `sc_pop`)
   - Zone mapping relationships (mapping ward numbers to one of the 12 MCD zones)
+
+> **Data source:** Derived from State Election Commission (SEC), Delhi 2022 Ward Delimitation boundaries (`delhi_wards.geojson`), Municipal Corporation of Delhi (MCD) 12-zone administrative mapping (`ward-zone-map.ts`), and Census 2011 population figures. Verify upstream open-data licence terms before redistribution.
 
 ### 📈 Real-Time Regional Health Scores (CM Dashboard)
 Using coordinates from the `complaints` table, Turf.js calculations in the CM Command Center perform real-time point-in-polygon checks (`@turf/boolean-point-in-polygon`) against these 250 ward boundaries. This enables live health scores:
@@ -786,7 +781,7 @@ graph TD
     end
 
     subgraph EXT["🔌 External Services"]
-        GMN[🤖 Google Gemini\nPaid API]
+        GMN[🤖 Google Gemini]
         MAPS[🗺️ Mappls Maps\nLeaflet.js]
         GAUTH[🔐 Google OAuth]
         RCAP[🛡️ Cloudflare Turnstile]
@@ -826,7 +821,7 @@ graph TD
 | **Frontend** | Next.js 15 + React 19 + Tailwind v4 | PWA, server components, routing |
 | **Backend** | FastAPI (Python) | Seva chatbot, DIGIPIN API, analytics |
 | **Database** | PostgreSQL 15 + PostGIS 3.4 (Supabase) | All data, spatial queries, RLS |
-| **AI** | Google Gemini (Paid API) | Natural language classification, multi-turn chat |
+| **AI** | Google Gemini | Natural language classification, multi-turn chat |
 | **Maps** | Mappls API + Leaflet.js | India-specific geocoding, interactive map |
 | **Auth** | Supabase Auth + Google OAuth | Role-based access, magic links |
 | **Location Standard** | DIGIPIN (Dept of Posts, GoI) | 10-char 4m×4m location encoding |
@@ -896,26 +891,15 @@ graph TD
 | `update_complaint_status_citizen(...)` | Citizen closure decision status update helper |
 | `nearest_urgent_complaint(...)` | Worker dispatch helper using proximity + urgency |
 
-### Paid API Configuration & Model Resilience
-
-> **Important:** The `GEMINI_API_KEY` in this project is configured to use Google's **paid, billed API tier** to ensure high-performance reliability.
->
-> **Why?** Free-tier availability and rate limits can change. A billed plan with explicit safeguards keeps behavior predictable for real deployments and demos. JanSamadhan therefore uses:
-> - No accidental billing charges
-> - Graceful degradation when quota is hit (falls back to manual form)
-> - Safe for public demo deployment
->
-> For production deployment at scale, upgrading to a billed API key with usage caps is recommended.
-
 ---
 
 ## 🔐 Security Design
 
 ### Cloudflare Turnstile
-Cloudflare Turnstile is integrated on complaint submission to prevent automated bots from flooding the system with fake complaints. This is critical for a civic platform where complaint volume directly affects authority workload.
+Cloudflare Turnstile is integrated on complaint submission to prevent automated bots from flooding the system with fake complaints. This matters for a civic platform where complaint volume directly affects authority workload.
 
 ### Row-Level Security (28 Policies)
-All 8 database tables have RLS enabled. Policies use `auth.uid()` and `auth.jwt()` — never recursive subqueries.
+All 8 database tables have RLS enabled. Policies use `auth.uid()` and `auth.jwt()` and avoid recursive subqueries.
 
 | Role | What They Can Access |
 |---|---|
@@ -925,8 +909,8 @@ All 8 database tables have RLS enabled. Policies use `auth.uid()` and `auth.jwt(
 | **Admin** | Full access across all tables |
 | **service_role** | Bypass for server-side triggers and cron only |
 
-### DIGIPIN Offline Capability
-DIGIPIN encoding is a pure algorithm — no external API call required. Even in low-connectivity areas, complaint location can be accurately encoded and stored.
+### DIGIPIN Encoding
+DIGIPIN encoding is a pure algorithm with no external API call required, so complaint coordinates can be encoded without depending on a third-party service.
 
 ### ENUM State Machine
 `complaint_status`, `severity_level`, and `worker_availability` are PostgreSQL ENUM types. Invalid values are rejected at the database level before any trigger or policy runs.
@@ -939,38 +923,34 @@ DIGIPIN encoding is a pure algorithm — no external API call required. Even in 
 |---|---|
 | **Mobile browsers** | Chrome, Safari, Firefox (Android and iOS) |
 | **Desktop browsers** | Chrome, Firefox, Edge, Safari |
-| **Offline capability** | DIGIPIN encoding works offline; complaint form data cached locally |
+| **Offline capability** | DIGIPIN encoding works offline; a full offline PWA is planned (see Roadmap) |
 | **Photo upload** | HEIC (iPhone), JPEG, PNG — auto-converted, 5MB limit |
-| **Map** | Leaflet.js with Mappls India tiles — works on 2G+ connections |
+| **Map** | Leaflet.js with Mappls India tiles, designed for low-bandwidth connections |
 | **Language** | Multilingual complaint intake (text + voice): Hindi, English, Tamil, Telugu, Kannada, Malayalam, Bengali, Marathi, Gujarati, Punjabi |
 
 ---
 
 ## 🗺️ Roadmap — National Deployment
 
-JanSamadhan is designed from day one for national scale. The Delhi pilot covers 9 jurisdiction zones and 42+ categories.
+JanSamadhan is designed for national scale. The Delhi pilot covers 10 jurisdiction bodies and 43 categories.
 
 | Phase | Feature | Status |
 |---|---|---|
-| **Phase 1** | Delhi pilot — 9 zones, 42+ categories | ✅ Complete |
+| **Phase 1** | Delhi pilot — 10 jurisdiction bodies, 43 categories | ✅ Complete |
 | **Phase 2** | Multi-city: Mumbai (BMC), Bengaluru (BBMP), Chennai (GCC) | 🔄 Planned |
 | **Phase 3** | Offline PWA — service worker caching for low-connectivity | 🔄 Planned |
 | **Phase 4** | WhatsApp integration — webhook + closure confirmation + guided submission flows | ✅ Live (v1) |
 | **Phase 5** | CPGRAMS bridge — API integration for cross-jurisdiction escalation | 🔄 Planned |
-| **Phase 6** | Official DIGIPIN REST API (India Post v2, expected 2027) | 🔄 Planned | 
+| **Phase 6** | Official DIGIPIN REST API integration (when published by India Post) | 🔄 Planned |
 
 ---
 
 <div align="center">
 
----
-
-<img src="./Emblem_rm.svg" alt="JanSamadhan" width="50" height="80" />
-
 **जन समाधान**
 
 *Built with ❤️ for 1.4 billion citizens*
 
-[🌐 Live Demo](http://localhost:3000/) · [📝 File an Issue](http://localhost:3000/) · Hackathon 2026 · Abhinav
+[📝 File an Issue](../../issues) · Hackathon 2026 · Abhinav
 
 </div>
