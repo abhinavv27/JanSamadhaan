@@ -189,7 +189,7 @@ export default function DocumentationClient() {
         brandName="JanSamadhan"
         tagline="Civic complaint intelligence with accountable resolution workflows."
         socialLinks={[
-          { platform: "github", href: "https://github.com/Medhansh-741/ps-crm" },
+          { platform: "github", href: "https://github.com/abhinavv27/JanSamadhaan" },
           { platform: "twitter", href: "https://twitter.com" },
           { platform: "linkedin", href: "https://linkedin.com" },
         ]}

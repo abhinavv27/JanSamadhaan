@@ -24,7 +24,7 @@ export async function generateMetadata(
   const firstPhoto = ticket.photo_urls?.[0];
   const image = firstPhoto && firstPhoto.startsWith("http") 
     ? firstPhoto 
-    : "https://jansamadhan.perkkk.dev/icon.png";
+    : "http://localhost:3000/icon.png";
   
   return {
     title: `${ticket.title} | JanSamadhan`,

@@ -20,7 +20,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://jansamadhan.perkkk.dev"),
+  metadataBase: new URL("http://localhost:3000"),
   title: "Jan Samadhan | Delhi's Public Grievance Portal | Jansamadhan",
   description:
     "Jan Samadhan (Jansamadhan) is Delhi's centralized public grievance platform. Report civic issues, track complaint status, and connect with local authorities in India.",
@@ -34,17 +34,17 @@ export const metadata: Metadata = {
     "Jan Samadhan Status",
   ],
   alternates: {
-    canonical: "https://jansamadhan.perkkk.dev",
+    canonical: "http://localhost:3000",
   },
   openGraph: {
     title: "Jan Samadhan | Delhi's Public Grievance Portal",
     description:
       "Official Jan Samadhan (Jansamadhan) platform for citizens to report and track civic issues in Delhi, India.",
-    url: "https://jansamadhan.perkkk.dev",
+    url: "http://localhost:3000",
     siteName: "JanSamadhan",
     images: [
       {
-        url: "https://jansamadhan.perkkk.dev/icon.png",
+        url: "http://localhost:3000/icon.png",
         width: 800,
         height: 600,
         alt: "Jan Samadhan Emblem",
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     title: "Jan Samadhan | Delhi's Public Grievance Portal",
     description:
       "Report civic issues, track progress, and build a better Delhi with Jan Samadhan.",
-    images: ["https://jansamadhan.perkkk.dev/icon.png"],
+    images: ["http://localhost:3000/icon.png"],
   },
   robots: {
     index: true,
@@ -88,8 +88,8 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@type": "GovernmentOrganization",
     name: "Jan Samadhan Delhi",
-    url: "https://jansamadhan.perkkk.dev",
-    logo: "https://jansamadhan.perkkk.dev/icon.png",
+    url: "http://localhost:3000",
+    logo: "http://localhost:3000/icon.png",
     address: {
       "@type": "PostalAddress",
       addressLocality: "New Delhi",

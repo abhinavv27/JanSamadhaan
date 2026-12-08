@@ -15,10 +15,7 @@ if (typeof window !== 'undefined') {
 }
 
 const teamMembers = [
-  { name: 'Shrey', role: 'Full Stack Developer' },
-  { name: 'Shreyas', role: 'Frontend Developer' },
-  { name: 'Prakhar', role: 'Backend Developer' },
-  { name: 'Medhansh', role: 'Project Manager' },
+  { name: 'Abhinav', role: 'Full Stack Developer' },
 ];
 
 const capabilities = [
@@ -65,17 +62,17 @@ export default function AboutPage() {
 
       {/* Hero Section */}
       <section className="relative px-6 pt-32 pb-20 lg:px-20 min-h-[70vh] flex flex-col justify-center">
-        <FadedText text="404" className="absolute top-20 left-1/2 -translate-x-1/2 text-[10rem] md:text-[20rem] opacity-5 pointer-events-none" />
+        <FadedText text="ABHINAV" className="absolute top-20 left-1/2 -translate-x-1/2 text-[10rem] md:text-[20rem] opacity-5 pointer-events-none" />
         <div className="mx-auto w-full max-w-7xl animate-slide-up relative z-10">
           <h1 className="text-[5rem] md:text-[8rem] lg:text-[10rem] font-bold leading-[0.9] tracking-tighter">
-            Team 404<br />Innovators.
+            Abhinav<br />Innovator.
           </h1>
 
           <div className="mt-12 flex flex-col md:flex-row justify-between items-start md:items-end gap-8">
             <div className={`max-w-md text-lg md:text-xl font-medium ${isDark ? "text-[#d3c2af]" : "text-[#4a3c31]"}`}>
               We are the passionate minds behind JanSamadhan. A dynamic group of developers, designers, and visionaries committed to transforming public service through technology and spotless design.
               <div className="mt-8">
-                <a href="https://github.com/Prakharrdev/ps-crmdev1" target="_blank" rel="noopener noreferrer" className={`inline-block px-6 py-3 rounded-full text-sm font-semibold transition-transform hover:scale-105 ${isDark ? "bg-[#e9ddce] text-[#2a221c]" : "bg-[#1c1612] text-[#ddd1c0]"}`}>
+                <a href="https://github.com/abhinavv27/JanSamadhaan" target="_blank" rel="noopener noreferrer" className={`inline-block px-6 py-3 rounded-full text-sm font-semibold transition-transform hover:scale-105 ${isDark ? "bg-[#e9ddce] text-[#2a221c]" : "bg-[#1c1612] text-[#ddd1c0]"}`}>
                   View Repository
                 </a>
               </div>
@@ -196,7 +193,7 @@ export default function AboutPage() {
           </div>
 
           <div className="shrink-0 mt-8 md:mt-0 self-end md:self-auto">
-            <a href="https://github.com/Prakharrdev/ps-crmdev1" target="_blank" rel="noopener noreferrer" className={`inline-flex items-center gap-4 px-8 py-5 rounded-full text-lg font-semibold transition-transform hover:scale-105 ${isDark ? "bg-[#e9ddce] text-[#2a221c]" : "bg-[#1c1612] text-[#ddd1c0]"}`}>
+            <a href="https://github.com/abhinavv27/JanSamadhaan" target="_blank" rel="noopener noreferrer" className={`inline-flex items-center gap-4 px-8 py-5 rounded-full text-lg font-semibold transition-transform hover:scale-105 ${isDark ? "bg-[#e9ddce] text-[#2a221c]" : "bg-[#1c1612] text-[#ddd1c0]"}`}>
               View the Project
               <span className="text-xl">→</span>
             </a>
@@ -209,11 +206,11 @@ export default function AboutPage() {
         brandColorDark="#ffffff"
         newsletterTitleColor={isDark ? "#ffffff" : "#000000"}
         newsletterTitleColorDark="#ffffff"
-        brandName="Team 404"
+        brandName="Abhinav"
         tagline="Designing delightful digital experiences."
         socialLinks={[
           { platform: "twitter", href: "https://twitter.com" },
-          { platform: "github", href: "https://github.com/Prakharrdev/ps-crmdev1" },
+          { platform: "github", href: "https://github.com/abhinavv27/JanSamadhaan" },
           { platform: "linkedin", href: "https://linkedin.com" },
         ]}
         showNewsletter={true}

@@ -276,7 +276,7 @@ function CitizenTicketsPageContent() {
         // Use the latest ticket's created_at as the 'since' threshold for delta sync
         const lastSyncTime = localData.length > 0 ? localData[0].created_at : null;
 
-        const API_URL = process.env.NEXT_PUBLIC_API_URL || "https://api.jansamadhan.perkkk.dev";
+        const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
         const url = new URL(`${API_URL}/citizen/tickets`);
         if (lastSyncTime) {
           url.searchParams.set("since", lastSyncTime);

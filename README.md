@@ -9,14 +9,14 @@
 
 **A Production-Ready Smart Civic Grievance Management System for India**
 
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-jansamadhan.perkkk.dev-D4AF37?style=for-the-badge)](https://jansamadhan.perkkk.dev/)
+[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-localhost:3000-D4AF37?style=for-the-badge)](http://localhost:3000/)
 [![Next.js](https://img.shields.io/badge/Next.js_15-000000?style=for-the-badge&logo=nextdotjs)](https://nextjs.org/)
 [![Supabase](https://img.shields.io/badge/Supabase_+_PostGIS-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![Gemini](https://img.shields.io/badge/Gemini_AI_(Paid_API)-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/)
 [![DIGIPIN](https://img.shields.io/badge/DIGIPIN-India_Post_Standard-FF6600?style=for-the-badge)](https://www.indiapost.gov.in/)
 
-> **Hackathon Submission · March 2026 · Team 404**
+> **Hackathon Submission · November 2026 · Abhinav**
 
 *Every complaint is a contract between a citizen and their government.*
 *JanSamadhan makes that contract **visible, enforceable, and measurable.***
@@ -33,7 +33,7 @@
 
 1. [Problem Statement](#-problem-statement)
 2. [Why JanSamadhan is Different](#-why-jansamadhan-is-different)
-3. [April 2026 Feature Update](#-april-2026-feature-update)
+3. [December 2026 Feature Update](#-december-2026-feature-update)
 4. [The 5 Major Portals & Command Center](#-the-5-major-portals--command-center)
 5. [Setup Guide](#-setup-guide)
 6. [How To Start (Local Runtime)](#-how-to-start-local-runtime)
@@ -120,11 +120,11 @@ Thanks to serverless optimization, containerized portability, and the model's ne
 
 ---
 
-## 🆕 April 2026 Feature Update
+## 🆕 December 2026 Feature Update
 
 ### 1. Smart Notification Deep Links (Email + WhatsApp)
 - Notification links now open the **exact ticket detail page** directly:
-    - `https://jansamadhan.perkkk.dev/citizen/tickets/details?id=<complaint_uuid>`
+    - `http://localhost:3000/citizen/tickets/details?id=<complaint_uuid>`
 - Backend now supports deployed-domain link control through `FRONTEND_BASE_URL`.
 - Implemented for complaint emails, WhatsApp closure-confirmation pings, and guided citizen follow-up.
 - WhatsApp bot flow supports menu-driven reporting, image-first intake, location capture, status lookup, and account linking.
@@ -169,7 +169,7 @@ Thanks to serverless optimization, containerized portability, and the model's ne
 |---|---|---|---|---|
 | 👤 **Citizen** | `/citizen` (Home) | *Login via Google* | — | Click "Sign in with Google" — auto-assigns Citizen role |
 | 🏛️ **Authority** | `/authority` | `authority@gmail.com` | `Test1234!` | Email + Password login + Sign in with Google|
-| 👷 **Worker** | `/worker` | `prakharwork@gmail.com` | `Test1234!` | Email + Password login + Sign in with Google|
+| 👷 **Worker** | `/worker` | `worker@gmail.com` | `Test1234!` | Email + Password login + Sign in with Google|
 | ⚙️ **Admin** | `/admin` | `hackathondb@gmail.com` | `Test1234!` | Email + Password login + Sign in with Google|
 | 👑 **Chief Minister** | `/cm` | *Public / Closed loop* | — | Directly monitor city and regional health score performance |
 
@@ -971,6 +971,6 @@ JanSamadhan is designed from day one for national scale. The Delhi pilot covers 
 
 *Built with ❤️ for 1.4 billion citizens*
 
-[🌐 Live Demo](https://jansamadhan.perkkk.dev/) · [📝 File an Issue](https://jansamadhan.perkkk.dev/) · Hackathon 2026 · Team 404
+[🌐 Live Demo](http://localhost:3000/) · [📝 File an Issue](http://localhost:3000/) · Hackathon 2026 · Abhinav
 
 </div>

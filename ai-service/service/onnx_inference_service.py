@@ -23,7 +23,7 @@ load_dotenv()
 
 @dataclass
 class InferenceConfig:
-    """Configuration for YOLO inference. Frozen for System Reliability phase (Mar 24, 2026)."""
+    """Configuration for YOLO inference. Frozen for System Reliability phase (Nov 24, 2026)."""
     conf: float = None
     iou: float = 0.7
     imgsz: int = None

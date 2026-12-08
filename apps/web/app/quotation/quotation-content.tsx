@@ -105,11 +105,11 @@ export const quotationHero = {
 };
 
 export const quotationHeroChips = [
-  "Team 404",
+  "Abhinav",
   "MVP Live",
   "SDG 11 · SDG 16",
   "9 months development",
-  "19 April 2026",
+  "19 December 2026",
 ];
 
 function cx(...classes: Array<string | false | null | undefined>): string {
@@ -568,7 +568,7 @@ export function getQuotationSections(scale: QuotationScaleModel): QuotationSecti
               <tbody>
                 <tr>
                   <th>Team Name</th>
-                  <td>Team 404</td>
+                  <td>Abhinav</td>
                 </tr>
                 <tr>
                   <th>Project Title</th>
@@ -577,8 +577,8 @@ export function getQuotationSections(scale: QuotationScaleModel): QuotationSecti
                 <tr>
                   <th>Live URL</th>
                   <td>
-                    <a href="https://jansamadhan.perkkk.dev/" target="_blank" rel="noreferrer">
-                      jansamadhan.perkkk.dev
+                    <a href="http://localhost:3000/" target="_blank" rel="noreferrer">
+                      localhost:3000
                     </a>
                   </td>
                 </tr>
@@ -947,7 +947,7 @@ export function getQuotationSections(scale: QuotationScaleModel): QuotationSecti
               <br />
               Ward population: 93,000 (Census 2011 interpolated) · Filing rate: 2% = 1,860 complaints/ward/month
             </p>
-            <span className={styles.footerBrand}>Team 404 · JanSamadhan · 2026</span>
+            <span className={styles.footerBrand}>Abhinav · JanSamadhan · 2026</span>
           </footer>
         </>
       ),

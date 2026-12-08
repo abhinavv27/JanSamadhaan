@@ -1,5 +1,5 @@
 -- Migration: Add CCTV Verification Columns
--- Created: 2026-03-27
+-- Created: 2026-11-27
 -- Purpose: Add verification tracking columns to cctv_cameras table
 
 -- Add verification tracking columns to cctv_cameras table

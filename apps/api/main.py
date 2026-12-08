@@ -90,10 +90,6 @@ origins = [
     "http://127.0.0.1:3000",
     "http://127.0.0.1:3001",
     "http://10.176.53.15:3000",
-    "https://jansamadhan.perkkk.dev",
-    "https://api.jansamadhan.perkkk.dev",
-    "https://ps-crmdev1-production.up.railway.app",
-    "https://ps-crmdev1-429388782457.europe-west1.run.app",
 ]
 
 # Allow adding origins via environment variable

@@ -6,13 +6,13 @@ export const metadata: Metadata = {
   description:
     "Comprehensive technical documentation for JanSamadhan, including architecture, lifecycle guarantees, API surface, operations, and roadmap.",
   alternates: {
-    canonical: "https://jansamadhan.perkkk.dev/documentation",
+    canonical: "http://localhost:3000/documentation",
   },
   openGraph: {
     title: "JanSamadhan Documentation",
     description:
       "Detailed JanSamadhan platform documentation for judges, engineers, and civic stakeholders.",
-    url: "https://jansamadhan.perkkk.dev/documentation",
+    url: "http://localhost:3000/documentation",
     siteName: "JanSamadhan",
     locale: "en_IN",
     type: "website",

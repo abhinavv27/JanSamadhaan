@@ -362,7 +362,7 @@ def get_distinct_timestamps_count(digipin: str, seconds: int, request_id: Option
         res = sb.table("detections_telemetry").select("timestamp").eq("digipin", digipin).gt("timestamp", cutoff).execute()
         if not res.data: return 0
         
-        # Extract unique seconds (first 19 chars of ISO format: '2026-03-27T12:00:00')
+        # Extract unique seconds (first 19 chars of ISO format: '2026-11-27T12:00:00')
         unique_times = set([ts.get("timestamp", "")[:19] for ts in res.data])
         unique_times.discard("")
         return len(unique_times)
@@ -381,7 +381,7 @@ def count_distinct_detection_days(digipin: str, days: int = 14, request_id: Opti
         res = sb.table("detections_telemetry").select("timestamp").eq("digipin", digipin).gt("timestamp", cutoff).execute()
         if not res.data: return 0
         
-        # Extract unique dates (first 10 chars of ISO format: '2026-03-27')
+        # Extract unique dates (first 10 chars of ISO format: '2026-11-27')
         unique_days = set([ts.get("timestamp", "")[:10] for ts in res.data])
         unique_days.discard("")
         return len(unique_days)

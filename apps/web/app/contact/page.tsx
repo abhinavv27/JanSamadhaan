@@ -342,11 +342,11 @@ export default function ContactPage() {
         brandColorDark="#ffffff"
         newsletterTitleColor="#000000"
         newsletterTitleColorDark="#ffffff"
-        brandName="Team 404"
+        brandName="Abhinav"
         tagline="Designing delightful digital experiences."
         socialLinks={[
           { platform: 'twitter', href: 'https://twitter.com' },
-          { platform: 'github', href: 'https://github.com/Medhansh-741/ps-crm' },
+          { platform: 'github', href: 'https://github.com/abhinavv27/JanSamadhaan' },
           { platform: 'linkedin', href: 'https://linkedin.com' },
         ]}
         showNewsletter={true}

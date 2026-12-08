@@ -31,11 +31,11 @@ export default function LeaderboardPage() {
         brandColorDark="#ffffff"
         newsletterTitleColor={isDark ? "#ffffff" : "#000000"}
         newsletterTitleColorDark="#ffffff"
-        brandName="Team 404"
+        brandName="Abhinav"
         tagline="Designing delightful digital experiences."
         socialLinks={[
           { platform: "twitter", href: "https://twitter.com" },
-          { platform: "github", href: "https://github.com/Prakharrdev/ps-crmdev1" },
+          { platform: "github", href: "https://github.com/abhinavv27/JanSamadhaan" },
           { platform: "linkedin", href: "https://linkedin.com" },
         ]}
         showNewsletter={true}

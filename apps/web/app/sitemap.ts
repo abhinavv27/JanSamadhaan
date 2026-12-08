@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://jansamadhan.perkkk.dev';
+  const baseUrl = 'http://localhost:3000';
 
   // Publicly accessible routes
   const routes = [

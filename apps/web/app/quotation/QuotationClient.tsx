@@ -417,11 +417,11 @@ export default function QuotationClient() {
 
       <div className={styles.printHidden}>
         <MegaFooter
-          brandName="Team 404"
+          brandName="Abhinav"
           tagline="Designing delightful digital experiences."
           socialLinks={[
             { platform: "twitter", href: "https://twitter.com" },
-            { platform: "github", href: "https://github.com/Prakharrdev/ps-crmdev1" },
+            { platform: "github", href: "https://github.com/abhinavv27/JanSamadhaan" },
             { platform: "linkedin", href: "https://linkedin.com" },
           ]}
           showNewsletter

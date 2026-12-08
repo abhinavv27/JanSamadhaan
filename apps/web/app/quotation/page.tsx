@@ -6,13 +6,13 @@ export const metadata: Metadata = {
   description:
     "Detailed project quotation for JanSamadhan, including scope, technical architecture, timeline, and scale-based cost model.",
   alternates: {
-    canonical: "https://jansamadhan.perkkk.dev/quotation",
+    canonical: "http://localhost:3000/quotation",
   },
   openGraph: {
     title: "JanSamadhan Quotation",
     description:
       "Detailed quotation and delivery model for the JanSamadhan civic grievance platform.",
-    url: "https://jansamadhan.perkkk.dev/quotation",
+    url: "http://localhost:3000/quotation",
     siteName: "JanSamadhan",
     locale: "en_IN",
     type: "website",

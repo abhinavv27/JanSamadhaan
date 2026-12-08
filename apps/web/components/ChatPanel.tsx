@@ -20,7 +20,7 @@ const LocationPinPicker = dynamic(() => import("@/components/LocationPinPicker")
   ),
 });
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL || "https://api.jansamadhan.perkkk.dev";
+const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
 
 function toUserFacingError(error: unknown): string {
   const message = error instanceof Error ? error.message : String(error ?? "Unknown error");

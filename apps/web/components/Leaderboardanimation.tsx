@@ -15,7 +15,7 @@ const initialPlayers: Player[] = [
   { id: "p1", name: "Alex", score: 2100, rank: 0 },
   { id: "p2", name: "Jordan", score: 1850, rank: 1 },
   { id: "p3", name: "Taylor", score: 1600, rank: 2 },
-  { id: "target", name: "Shrey", score: 1200, rank: 3 },
+  { id: "target", name: "Abhinav", score: 1200, rank: 3 },
   { id: "p5", name: "Morgan", score: 950, rank: 4 },
 ];
 

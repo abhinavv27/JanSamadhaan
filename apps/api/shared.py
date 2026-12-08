@@ -54,14 +54,14 @@ if MAPPLS_API_KEY:
 RESEND_API_KEY = os.getenv("RESEND_API_KEY")
 if RESEND_API_KEY:
     RESEND_API_KEY = RESEND_API_KEY.strip()
-RESEND_FROM_EMAIL = os.getenv("RESEND_FROM_EMAIL", "Jansamadhan@mail.perkkk.dev").strip() or "Jansamadhan@mail.perkkk.dev"
+RESEND_FROM_EMAIL = os.getenv("RESEND_FROM_EMAIL", "noreply@jansamadhan.local").strip() or "noreply@jansamadhan.local"
 AI_SERVICE_URL = os.getenv("AI_SERVICE_URL")
 if AI_SERVICE_URL:
     AI_SERVICE_URL = AI_SERVICE_URL.strip()
 REDIS_URL = os.getenv("REDIS_URL")
 if REDIS_URL:
     REDIS_URL = REDIS_URL.strip()
-FRONTEND_BASE_URL = os.getenv("FRONTEND_BASE_URL", "https://jansamadhan.perkkk.dev").strip().rstrip("/")
+FRONTEND_BASE_URL = os.getenv("FRONTEND_BASE_URL", "http://localhost:3000").strip().rstrip("/")
 
 # Startup Validation
 print(f"DEBUG: SUPABASE_URL={SUPABASE_URL}")
@@ -194,7 +194,7 @@ def _status_label(status: Optional[str]) -> str:
 
 def build_ticket_details_url(complaint_id: Optional[str]) -> str:
     """Build an absolute URL to the citizen ticket details page."""
-    base_url = FRONTEND_BASE_URL or "https://jansamadhan.perkkk.dev"
+    base_url = FRONTEND_BASE_URL or "http://localhost:3000"
     normalized_id = str(complaint_id or "").strip()
     if not normalized_id:
         return f"{base_url}/citizen/tickets"
@@ -593,7 +593,7 @@ def reverse_geocode_from_coordinates(latitude: float, longitude: float) -> Dict[
             req = urllib.request.Request(
                 url,
                 headers={
-                    "Referer": "https://jansamadhan.perkkk.dev",
+                    "Referer": "http://localhost:3000",
                     "User-Agent": "JanSamadhan/1.0",
                 },
             )

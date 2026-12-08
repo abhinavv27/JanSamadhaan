@@ -52,7 +52,7 @@ export default function TermsAndConditionsPage() {
             Terms & Conditions.
           </h1>
           <p className={`text-lg md:text-xl font-medium ${textMutedClass}`}>
-            Last Updated: March 2026
+            Last Updated: November 2026
           </p>
         </div>
       </section>
@@ -146,11 +146,11 @@ export default function TermsAndConditionsPage() {
       <MegaFooter
         brandColor={isDark ? "#ffffff" : "#000000"}
         brandColorDark="#ffffff"
-        brandName="Team 404"
+        brandName="Abhinav"
         tagline="Designing delightful digital experiences."
         socialLinks={[
           { platform: "twitter", href: "https://twitter.com" },
-          { platform: "github", href: "https://github.com/Prakharrdev/ps-crmdev1" },
+          { platform: "github", href: "https://github.com/abhinavv27/JanSamadhaan" },
           { platform: "linkedin", href: "https://linkedin.com" },
         ]}
         showNewsletter={true}
