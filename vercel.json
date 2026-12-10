@@ -4,7 +4,7 @@
     "ai-service": {
       "root": "ai-service",
       "runtime": "python",
-      "entrypoint": "service.py"  // Replace "main.py" with the actual entrypoint file for your Python application
+      "entrypoint": "service.py"  
     },
     "api": {
       "root": "apps/api",
