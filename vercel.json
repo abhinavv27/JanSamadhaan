@@ -3,7 +3,8 @@
   "services": {
     "ai-service": {
       "root": "ai-service",
-      "runtime": "python"
+      "runtime": "python",
+      "entrypoint": "main.py"  // Replace "main.py" with the actual entrypoint file for your Python application
     },
     "api": {
       "root": "apps/api",
