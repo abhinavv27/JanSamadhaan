@@ -3,8 +3,14 @@
   "services": {
     "ai-service": {
       "root": "ai-service",
-      "runtime": "python",
-      "entrypoint": "service/main.py"
+  "runtime": "docker", 
+  "builds": [
+    {
+      "docker": {
+        "dockerfile": "Dockerfile" 
+      }
+    }
+  ]
     },
     "api": {
       "root": "apps/api",
