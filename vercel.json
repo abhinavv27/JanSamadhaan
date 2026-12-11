@@ -3,7 +3,11 @@
   "services": {
     "ai-service": {
       "root": "ai-service",
+<<<<<<< HEAD
       "runtime": "python"
+=======
+      "runtime": "docker"
+>>>>>>> 61b0cbc50bc04d76754cf9e189f404dcac29681a
     },
     "api": {
       "root": "apps/api",
@@ -28,3 +32,7 @@
       }
     }
   ]
+<<<<<<< HEAD
+=======
+}
+>>>>>>> 61b0cbc50bc04d76754cf9e189f404dcac29681a
