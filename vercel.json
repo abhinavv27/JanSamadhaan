@@ -3,14 +3,7 @@
   "services": {
     "ai-service": {
       "root": "ai-service",
-  "runtime": "docker", 
-  "builds": [
-    {
-      "docker": {
-        "dockerfile": "Dockerfile" 
-      }
-    }
-  ]
+      "runtime": "docker"
     },
     "api": {
       "root": "apps/api",
