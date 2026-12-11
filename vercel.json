@@ -1,9 +1,17 @@
+
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "services": {
     "ai-service": {
       "root": "ai-service",
-      "runtime": "docker"
+      "runtime": "python",
+      "builds": [
+        {
+          "docker": {
+            "dockerfile": "Dockerfile"
+          }
+        }
+      ]
     },
     "api": {
       "root": "apps/api",
